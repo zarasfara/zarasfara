@@ -7,11 +7,6 @@ I'm a backend web developer.
 
 - I’m currently learning Go, C#(ASP.NET).
 
-## 📞 Connect with me
-
-[![portfolio](https://img.shields.io/badge/telegram-000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zarasfara)
-
-
 ## ⚒️ Languages and Tools
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,go,cs,dotnet,docker,laravel,linux,mysql,postgres,php,postman,vue,git)](https://skillicons.dev)
 
